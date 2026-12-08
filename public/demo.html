@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      function VerifyName() {
+        var UserName = document.getElementById("userName").value;
+        var UserError = document.getElementById("UserError");
+        if (UserName.length < 4) {
+          UserError.innerHTML = "Name too short min 4 chars".fontcolor("red");
+        } else {
+          UserError.innerHTML = "";
+        }
+        if (UserName.length > 10) {
+          UserError.innerHTML = "Name is too long".fontcolor("red");
+        }
+        if (UserName == "") {
+          UserError.innerHTML = "User Name is required".fontcolor("red");
+        }
+      }
+    </script>
+    <dl>
+      <dt>User Name</dt>
+      <dd><input type="text" onkeyup="VerifyName()" id="userName" /></dd>
+      <dd id="UserError"></dd>
+    </dl>
+  </body>
+</html>

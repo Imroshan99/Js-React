@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index Of string method example</title>
+  </head>
+  <script>
+    function verifyEmail() {
+      var email = document.getElementById("email").value;
+
+      var errorEmail = document.getElementById("error");
+
+      if (email.indexOf("@") == -1) // -1 == -1 >>> true
+      {
+        errorEmail.innerHTML = "Invalid Email ID , please include @ in email".fontcolor("red");
+      } else {
+        errorEmail.innerHTML = "";
+      }
+      if (email.startsWith("roshan")) {
+        errorEmail.innerHTML = "Your email starts with roshan word".fontcolor("red");
+      }
+    }
+  </script>
+  <body>
+    Email: <input id="email" type="email" onblur="verifyEmail()" />
+    <span id="error"></span>
+  </body>
+</html>

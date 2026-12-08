@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <!-- Loan amout -->
+      <h4 style="display: flex; justify-content: center; align-items: center">
+        Personal Loan EMI Calculator
+      </h4>
+      <div class="input-group">
+        <div class="input-header">
+          <label>Loan Amount</label>
+          <input
+            id="textAmount"
+            type="number"
+            min="25000"
+            max="1000000"
+            value="25000"
+            onchange="amountChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeAmount"
+          class="range-slider"
+          min="25000"
+          max="1000000"
+          value="25000"
+          type="range"
+          oninput="amountChangeHandler()"
+        />
+        <div class="range-label">
+          <span>₹ 25,000 </span>
+          <span>1,00,00,000 </span>
+        </div>
+      </div>
+
+      <!-- Loan Tenure -->
+      <div class="input-group">
+        <div class="input-header">
+          <label>Loan Tenure</label>
+          <input
+            id="textYear"
+            value="5"
+            type="number"
+            min="1"
+            max="7"
+            onchange="yearTextChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeYear"
+          class="range-slider"
+          value="5"
+          type="range"
+          min="1"
+          max="7"
+          oninput="yearTextChangeHandler()"
+        />
+        <div class="range-label">
+          <span>1 year </span>
+          <span>7 year </span>
+        </div>
+      </div>
+
+      <!-- Interest Rate -->
+      <div class="input-group">
+        <div class="input-header">
+          <label>Interest Rate</label>
+          <input
+            id="textRate"
+            value="10.25"
+            type="number"
+            min="10.25"
+            max="24"
+            onchange="rateChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeRate"
+          class="range-slider"
+          value="10.25"
+          type="range"
+          min="10.25"
+          max="24"
+          oninput="rateChangeHandler()"
+        />
+        <div class="range-label">
+          <span>10.25% PA </span>
+          <span>24% PA </span>
+        </div>
+      </div>
+      <button class="calculate-btn" onclick="changeNumber()">Calculate EMI</button>
+      <div id="result" class="result"></div>
+    </div>
+    <script src="../src/index1.js"></script>
+    <script src="../src/dynamic.js"></script>
+    <link rel="stylesheet" href="./emi.css" />
+  </body>
+</html>

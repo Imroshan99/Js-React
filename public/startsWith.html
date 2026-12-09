@@ -5,10 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<script>
+    function verifyCard(){
+       var cardNo= document.getElementById('cardNumberInput').value
+       var pic=document.getElementById('pic')
+       if(cardNo.endsWith('44')){       // 65645 5454 44
+        pic.src="./images/visa.jpg"
+       }else if(cardNo.startsWith("55")){
+        pic.src="./images/master.png"
+       }else if(cardNo.startsWith('+91')){
+        pic.src="./images/india.png"
+       }
+    }
+</script>
 <body>
     <dl>
         <dd>
-            <input type="email">
+            <dt>Your card number or Mobile number</dt>
+            <dd><input placeholder="Enter card or mobile number" onkeyup="verifyCard()" type="text" id="cardNumberInput"/> <img height="20" width="50" align="left" id="pic"/></dd>
         </dd>
     </dl>
 </body>

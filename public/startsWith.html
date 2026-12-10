@@ -9,6 +9,8 @@
     function verifyCard(){
        var cardNo= document.getElementById('cardNumberInput').value
        var pic=document.getElementById('pic')
+
+
        if(cardNo.endsWith('44')){       // 65645 5454 44
         pic.src="./images/visa.jpg"
        }else if(cardNo.startsWith("55")){
@@ -16,6 +18,7 @@
        }else if(cardNo.startsWith('+91')){
         pic.src="./images/india.png"
        }
+    
     }
 </script>
 <body>

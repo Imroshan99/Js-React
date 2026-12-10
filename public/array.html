@@ -1,0 +1,22 @@
+<script>
+  var values = [
+    110,
+    "Tv",
+    true,
+    [
+      "Pune",
+      "Nagpur",
+      function () {
+        document.write("inside array");
+      },
+    ],
+    function () {
+      document.write("hellow");
+    },
+  ];
+
+  var [id, name, stock, cities, hello] = values;
+  document.write(cities[2]());
+  //   document.write(hello());
+  //   document.write(id);
+</script>

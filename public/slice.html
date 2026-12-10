@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function getDatails() {
+        var emailInput = document.getElementById("email").value;
+        console.log("emailInput after trim()=>>", emailInput.trim());
+        console.log("emailInput before trim=>>", emailInput);
+        var atPosition = emailInput.indexOf("@");
+
+        var id = document.getElementById("id");
+        id.innerHTML = emailInput.substring(atPosition, 0);
+
+        var domain = document.getElementById("domain");
+        domain.innerHTML = emailInput.substring(atPosition + 1);
+      }
+    </script>
+    Your Email:<input type="text" id="email" onblur="getDatails()" />
+    <dl>
+      <dt>Your Id</dt>
+      <dd id="id"></dd>
+
+      <dt>Domain</dt>
+      <dd id="domain"></dd>
+    </dl>
+  </body>
+</html>

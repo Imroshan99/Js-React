@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var products = "Samsung TV-45000, Nike casuals-1000.33";
+      var [tv, shoes] = products.split(",");
+      var [name, price] = shoes.split("-");
+      var [tvName, tvPrice] = tv.split("-");
+      document.write(`
+        <h2>Shoes Details</h2>
+        Name: ${name}<br/>
+        Price: ${price}
+        <hr>
+        <h2>TV Details</h2>
+        Name: ${tvName}<br/>
+        Price: ${tvPrice}
+      `);
+    </script>
+  </body>
+</html>

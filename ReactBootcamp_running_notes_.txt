@@ -1,0 +1,1327 @@
+Pre-Requisites:
+-Only laptop is required
+-No prior prerequisites
+-Interest to learn
+	
+		
+
+Technology we will learn:
+HTML5
+CSS3
+Bootstrap
+Material UI
+formik-yup
+JavaScript-Programming lang 
+React-It is library of js  
+Ajax
+Redux
+React router Dom
+Typescript
+Git & GitHub
+Resume Building ( Resume ATS friendly)
+
+After successfully completing this course and practicing consistently, you will be prepared to apply for roles such as:
+
+1. Frontend developer
+2. React.js developer
+3. JavaScript developer
+4. UI developer
+5. Web developer
+
+
+Project:
+after one or two major topic
+
+Next Gen + React + AI
+
+One End to end MERN Stack Project
+MongoDB
+Express.js
+React.js
+Node.js
+
+What is protocol of HTML
+=> HTML is stateless protocol (Go get forgot)
+
+
+
+							JavaScript
+							=========
+
+What is JavaScript?
+
+-JavaScript is light weight interpreted and Just In Time compiled programming language
+
+Light weight: Refer to memory occupied and how heavy application is
+Interpreted: refers to line by line translation
+Compiled refer to translating entire program, all lines of program are translated simultaneously at the same time
+
+		a) JIT (just in time) compiled
+		b) AOT ( Ahead of time) compiled
+JIT [ Just in time] is process where javascript code is loaded into browser and compiled in browser
+AOT [Ahead of Time] is the process where js is compiled and process at application level.
+
+
+
+Bredan Eich is father of Javascript
+JavaScript is created by Bredan Eich
+
+Versions:
+ECMAScript (European computer manufacturing Association script)
+https://ecma-international.org/publications-and-standards/standards/ecma-262/
+
+(es5,ES6,es7, es 2021,2022,2023,2024,2025,2026)
+
+Setup Environment for JS project
+
+Node js(v26): 		Server side programing library
+npm(v11) : 		Node package manager
+
+https://nodejs.org/en/download
+-Download and install 26x
+
+
+What is Package manager?
+-It is software tool used by developer to install, update, to remove the libraries from the project
+-We used npm as package manager
+
+package manager
+npm
+yarn
+
+	After installing Node.js
+	1.open terminal (cmd)
+	2. verify using 'node -v'
+	3. verify npm -v
+	4.Download and install 'Visual studio code' using 	
+	https://code.visualstudio.com/download
+
+
+Visual Studio
+-Editor provides an IDE [ Integrated development environment ]
+-Project Run, Build, Debug,Test, Deploy
+
+	5. Open vs code editor IDE for JavaScript Project
+	E:/javascript-project =>cmd=> code .
+
+	6. Install vs code extensions
+		a) 'live server'
+		b) 'vs code icons' or c) material icons
+		
+
+
+=======================================
+
+Project creation command?
+npm init
+
+-package.json file contain project meta data, dependencies, library
+
+node_module => it contain libraries
+
+
+src folder		: it is used to keep all dynamic resource file
+		.js, .css, .scss, .ts, .json
+
+		button> click event> contact number}}}} Dynamically changes
+
+public folder	:  it is used to keep all static resources
+		html, images, pdf, mp4, docx
+
+
+
+
+
+
+JavaScript client side ( UI/Frontend side)
+
+javascript is used client side with HTML
+
+JS is NOT strongly typed language
+weakly typed language
+	var age =24
+		age="john" 		//valid
+		age=true			//valid
+JavaScript issues
+js is not strongly typed language
+js is not 100% OOPS language, but it can support some OOPS concept
+	
+Extensibility issue
+code level security
+Reusability issue
+3. JS can be disabled by browser
+
+
+FAQ: How JavaScript can be integrated into HTML Page
+
+Ans: in 3 different ways
+	a) inline 
+	b) Embedded/Internal JS
+	c)External file
+
+
+Inline JS
+ <button onclick="window.print()">Print</button> #inline js
+
+Embedded/Internal JS
+
+<script>
+
+///js code
+
+</script>
+
+
+
+External JS
+
+<script type="text/javascript> </script>
+
+
+js file
+function PrintPage() {
+  window.print();
+//   window is a global object provided by browser
+}
+
+
+.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script src="../src/index.js"></script>
+    <h2>Javascript</h2>
+    <button type="button" onclick="PrintPage()">Print</button>
+  </body>
+</html>
+
+
+
+
+
+FAQ: What is MIME type [Multipurpose Internet mail extentions]
+
+		ms-excel		.xls, .xlsx, .csv			MIME application/msexcel
+		images		.jpg, .png, .jpeg		MIME  image/jpeg
+
+
+
+		"text/javascript"			interpreter 
+		'text/babel'				js is used with babel compiler
+		'text/module'				Js module system
+
+
+
+For suggestion click "CTRL+ SPACE Bar"
+
+
+
+Js can access in HTML elements by using DOM hierarchy.
+window=>document.images[], forms[]
+
+2. Javacript can refere elements by using 'name'
+	name.property="value"
+
+3. JS can refer HTML element by using ID
+
+css selectors
+
+Primary selectors
+type, id, class
+
+
+index.js
+function bodyLoad() {
+  window.document.images[0].src = "../public/images/bag.jpg";
+  //   window.document.images[0].width = 200;
+  //   window.document.images[0].height = 200;
+
+  //   window.document.forms[0].elements[0].value = "Register";
+  //   window.document.forms[1].elements[1].value = "Login";
+  //   //   pic.src =" "../public/images/bag.jpg"
+  //   //   pic.width = 300;
+  //   //   pic.height = 300;
+
+  //   document.querySelector("#picId").src = "../public/images/bag.jpg";
+  //   //   document.getElementById("#pic").width = 400;
+  //   document.getElementById("#picId").height = 400;
+}
+
+<img id="imageId"/>  => document.getElementById("imageId)
+
+=====================================
+
+							JavaScript Variables
+
+What is variable?
+
+Variables are storage location in memory, where you can store a value and use it as any part any expression
+
+
+Variables declaration keywords:
+var
+let
+const
+
+-variables have 3 phase of configuration
+
+	a) Declaration
+	b) Assignment
+	c) Initialization
+
+
+var a; 		//declaring
+
+a=10;		// Assignment 
+
+var a=10		//Initialization
+	
+
+
+
+
+var
+-It defined function scope
+-You can declare in any block of function and it can access from parent function
+-It allows declaration, Initialization, assignment 
+-It allows shadowing
+-It allows hoisting.
+
+var x=20;
+var x=30;			//shadowing
+
+Shadowing: Reinitialization of any variable
+
+[bottom to top]
+
+
+
+
+let
+
+-it defines a block scope
+	inner block can access variable of outer block, but outer block cannot access 	variable of inner block
+-It allow declaration, assignment, initialization
+-It won't allow shadowing & hoisting
+
+{
+	block outer let -a
+	{
+	block inner -b 
+	}
+	document.write(b)
+}
+
+
+const
+
+-block scope
+-It allows only initialization
+-It will not allow declaration & assignment
+-It will not allow shadowing & hoisting
+-It cannot be change
+
+const x;			//invalid
+x=20				//invalid
+const x =30		//valid
+
+Variable Naming Rules:
+-Name must start with an alphabet or It can start with _
+	ex var 2020p		//invalid
+	ex var Product		//Invalid
+	ex var _product		//valid
+
+-Dont use special chars
+-Name can be alphanumeric
+ex 	var product2026		//valid
+
+-Name is case sensitive
+-Always use camelCase
+	product_details		//snake case
+	ProductDetails			//Pascal case
+	productDetails			//camel case
+
+
+
+var x=30
+var x2=40
+var x3=50
+
+ES6 => De-structuring 
+
+	var [x,x2,x3] =[10,20,40]
+
+Syntax:
+
+	var [property1, property2]  = [value1, value2]
+
+	[]		collection of values
+	
+
+
+
+
+					Data Type of JavaScript
+
+-JavaScript is not strongly typed language
+-JavaScript variables are Implicitly type
+
+var x=10; 		//x is number
+x = "A";			// x is string
+x=true			// x is boolean
+
+-javascript allows various types of data, which is classified into 2 groups
+
+	1. Primitive Data type
+	2. Non-Primitive
+
+
+Primitive Type 
+1.Number
+2.String
+3.Boolean
+4.Null
+5. Undefined
+6.Symbol(es6)
+
+
+Non-Primitive
+Array
+2. Object
+
+
+						Number Data Type
+
+-It represent a numeric value
+-Numeric value can be 
+	signed integer 		-5
+	unsigned integer 4
+	floating    34.4
+	decimal values 	20A
+	binary			101010
+
+-JavaScript is not strogly type language, so we have to explicitly verify the number by using -isNaN()
+
+-JavaScript provide parsing methods
+-Numeric string convert to number by using paringMethod
+
+	"10A"			can be converted into number
+	"A20"			Invalid
+	"10A20"   		can be convverted
+
+Parsing methods
+	parseInt()
+	parseFloat()
+
+-JavaScript provides 'Math' object to handle numeric expression & mathematical expression
+
+Math.max()
+Math.pow(5,2)
+Math.cos()
+Math.sin()
+
+
+
+EMI
+
+var emi=P*R*Math.pow(1+r,N)/ Math.pow(1+r,n) -1
+
+						String Data Type
+
+length()			: it returns total number of chars in string
+
+charAt()			:it return character present at specified index
+	str= "Welcome"
+	str.charAt(1)		// e	
+
+
+Example of length():
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      function VerifyName() {
+        var UserName = document.getElementById("userName").value;
+        var UserError = document.getElementById("UserError");
+        if (UserName.length < 4) {
+          UserError.innerHTML = "Name too short min 4 chars".fontcolor("red");
+        } else {
+          UserError.innerHTML = "";
+        }
+        if (UserName.length > 10) {
+          UserError.innerHTML = "Name is too long".fontcolor("red");
+        }
+        if (UserName == "") {
+          UserError.innerHTML = "User Name is required".fontcolor("red");
+        }
+      }
+    </script>
+    <dl>
+      <dt>User Name</dt>
+      <dd><input type="text" onkeyup="VerifyName()" id="userName" /></dd>
+      <dd id="UserError"></dd>
+    </dl>
+  </body>
+</html>
+
+
+Project:
+EMI calculator:
+
+emi.HTML
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <!-- Loan amout -->
+      <h4 style="display: flex; justify-content: center; align-items: center">
+        Personal Loan EMI Calculator
+      </h4>
+      <div class="input-group">
+        <div class="input-header">
+          <label>Loan Amount</label>
+          <input
+            id="textAmount"
+            type="number"
+            min="25000"
+            max="1000000"
+            value="25000"
+            onchange="amountChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeAmount"
+          class="range-slider"
+          min="25000"
+          max="1000000"
+          value="25000"
+          type="range"
+          oninput="amountChangeHandler()"
+        />
+        <div class="range-label">
+          <span>₹ 25,000 </span>
+          <span>1,00,00,000 </span>
+        </div>
+      </div>
+
+      <!-- Loan Tenure -->
+      <div class="input-group">
+        <div class="input-header">
+          <label>Loan Tenure</label>
+          <input
+            id="textYear"
+            value="5"
+            type="number"
+            min="1"
+            max="7"
+            onchange="yearTextChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeYear"
+          class="range-slider"
+          value="5"
+          type="range"
+          min="1"
+          max="7"
+          oninput="yearTextChangeHandler()"
+        />
+        <div class="range-label">
+          <span>1 year </span>
+          <span>7 year </span>
+        </div>
+      </div>
+
+      <!-- Interest Rate -->
+      <div class="input-group">
+        <div class="input-header">
+          <label>Interest Rate</label>
+          <input
+            id="textRate"
+            value="10.25"
+            type="number"
+            min="10.25"
+            max="24"
+            onchange="rateChangeHandler()"
+          />
+        </div>
+        <input
+          id="rangeRate"
+          class="range-slider"
+          value="10.25"
+          type="range"
+          min="10.25"
+          max="24"
+          oninput="rateChangeHandler()"
+        />
+        <div class="range-label">
+          <span>10.25% PA </span>
+          <span>24% PA </span>
+        </div>
+      </div>
+      <button class="calculate-btn" onclick="calculateHandler()">Calculate EMI</button>
+      <div id="result" class="result"></div>
+    </div>
+    <script src="../src/emi.js"></script>
+    <link rel="stylesheet" href="./emi.css" />
+  </body>
+</html>
+
+
+
+emi.css
+
+body {
+  background-color: #f7f7f7;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.calculator {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 50px;
+  background: #ebf5ff;
+  border: 1px dashed #f8f8f8;
+  border-radius: 25px;
+}
+.input-group {
+  margin-bottom: 35px;
+}
+
+.input-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.input-header label {
+  font-size: 20px;
+  font-weight: 500;
+  color: #222;
+}
+.input-header input {
+  outline: none;
+  border: none;
+  width: 100px;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+  color: #1c69a6;
+  margin-bottom: 15px;
+}
+.range-slider {
+  width: 100%;
+  height: 18px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: linear-gradient(to right, #004c8f 0%, #004c8f 30%, #9dc5ee 30%, #9dc5ee 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+.range-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background-color: #4f81b0;
+  border: 5px solid white;
+  outline: 3px dashed red;
+  cursor: pointer;
+}
+.range-label {
+  display: flex;
+  justify-content: space-between;
+}
+.calculate-btn {
+  width: 100%;
+  background: #004c8f;
+  padding: 15px;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.type-primary {
+  color: #004c8f;
+  font-weight: 600;
+  font-size: 20px;
+}
+.result {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+emi.js
+function amountChangeHandler() {
+  document.getElementById("textAmount").value = document.getElementById("rangeAmount").value;
+}
+function yearTextChangeHandler() {
+  document.getElementById("textYear").value = document.getElementById("rangeYear").value;
+}
+function rateChangeHandler() {
+  document.getElementById("textRate").value = document.getElementById("rangeRate").value;
+}
+
+function amountChangeHandler() {
+  document.getElementById("rangeAmount").value = document.getElementById("textAmount").value;
+}
+function yearTextChangeHandler() {
+  document.getElementById("rangeYear").value = document.getElementById("textYear").value;
+}
+function rateChangeHandler() {
+  document.getElementById("rangeRate").value = document.getElementById("textRate").value;
+}
+
+function calculateHandler() {
+  var p = document.getElementById("textAmount").value;
+  var n = document.getElementById("textYear").value * 12;
+  var r = document.getElementById("textRate").value / 12;
+
+  var emi = (p * r * Math.pow(1 + r, n)) / Math.pow(1 + r, n) - 1;
+  // var emi = (p * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+  console.log("emi=>", emi);
+  document.getElementById("result").innerHTML =
+    `Your Monthly EMI will be <span class="type-primary"> &#8377; ${Math.round(emi)}<span> for ₹ ${p} in ${n / 12} years`;
+}
+
+
+Formula of EMI:
+var emi=P*R*math
+
+p=textAmt
+r=textRate
+n=textYear
+
+
+css:
+
+FAQ: what box model
+
+margin: gap between border and another element
+
+
+padding: space between border and content
+
+border: space between margin & padding
+
+
+
+indexOf()			:It returns the index number of characters present in specified index
+
+				var name='welcome'
+				name.indexOf('e')			//1
+				name.indexOf('b')			//-1
+				name.indexOf('w')			//0
+				name.indexOf("@")			// -1
+
+
+				var email= 'fg'
+				email.indexOf('@') 		// -1
+				email.indexOf('f')		//0
+
+				
+
+
+lastIndexOf		:It return last occurrence index number of char
+
+				var name='welcome'
+				name.lastIndexOf('e')     // 6
+			
+				name.indexOf('e')		//1
+
+
+ASCII CODE
+
+a=> 97
+b=> 98
+c=> 99
+
+A=>		65
+B=> 		66
+C=> 		67
+
+
+charCodeAt()		: it return ASCII code character
+				
+				var name="Ajay"
+				name.charCodeAt(0)		// 65
+
+
+startsWith()	: it returns boolean true if string starts with specified char.
+
+			var str='Welcome'
+			str.startsWith("W")			//true	
+			str.startsWith('w')			//false	
+
+			var mob="+91 7507145884"
+			mob.startsWith('+91')		//true=> Indian number
+			mob.startsWith("+1")		//US
+
+
+endswith()  it returns boolean true if string End with specified char.
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index Of string method example</title>
+  </head>
+  <script>
+    function verifyEmail() {
+      var email = document.getElementById("email").value;
+
+      var errorEmail = document.getElementById("error");
+
+      if (email.indexOf("@") == -1) // -1 == -1 >>> true
+      {
+        errorEmail.innerHTML = "Invalid Email ID , please include @ in email".fontcolor("red");
+      } else {
+        errorEmail.innerHTML = "";
+      }
+      if (email.startsWith("roshan")) {
+        errorEmail.innerHTML = "Your email starts with roshan word".fontcolor("red");
+      }
+    }
+  </script>
+  <body>
+    Email: <input id="email" type="email" onblur="verifyEmail()" />
+    <span id="error"></span>
+  </body>
+</html>
+
+
+
+
+Static website
+static website display fixed content
+Example: static contact us page, pure HTML(without js)
+>> Public
+
+
+Dynamic website
+it can change its content based on user action
+Example: dashboad
+javascript, typescript files
+>>src
+
+
+
+							GITHUB
+							=======
+
+
+
+Repository=> project
+
+Incase friend project==> you want to take it with using GitHub 
+
+to clone the project: git clone project_url    
+
+I want to create a repository/project: git init
+
+
+git push
+git pull
+
+
+2 ways
+a. By command
+b. By GUI
+
+What is commit?
+It is checkpoint of our code, whenever we complete some changes, we create commit with message explaining what we have changed.
+
+
+aws codecommit/GitHub/bitbucket
+
+what is branch?
+separate working area, where we can develop a new feature or bug fixed without disturbing main/master branch
+
+What is the main/master branch?
+It is primary branch of project.
+
+
+2 way
+a. by command
+	git checkout -b 'branch_name'
+b. by GUI
+	>>main/master clicked>> create new branch clicked>>
+
+what is repository:
+-It is simply a project folder where all our project files and their version history 
+-It helps us to track the changes in our code
+-collaborative with other developer
+
+
+what is git init?
+it is used to inititalize a new repo in our project folder	
+
+what is git clone
+it is used to download an existing repository from GitHub to our local system
+
+what is git add
+It is used to move our modifed files into staging area before commiting.
+
+git commit
+it is used to save the staged changes in git history  with meaningfull message 
+
+git push
+It is used to upload our local commit  to a remote repository
+
+
+String Manipulation Methods
+-length() => total number of char present in string
+-charAt() =>it return char present at specified index
+-charCodeAt() => it return ASCII code char present in specified index	
+-indexOf()=> it return index number of char present at specified index
+-lastIndexOf()=> it get last occrence index
+-startsWith()=> It return boolean true if string starts with specified  char
+-endsWith()=> it return boolean true if string ends with specified char
+
+
+
+startsWith() example
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function verifyCard(){
+       var cardNo= document.getElementById('cardNumberInput').value
+       var pic=document.getElementById('pic')
+       if(cardNo.startsWith('44')){
+        pic.src="./images/visa.jpg"
+       }else if(cardNo.startsWith("55")){
+        pic.src="./images/master.png"
+       }else if(cardNo.startsWith('+91')){
+        pic.src="./images/india.png"
+       }
+    }
+</script>
+<body>
+    <dl>
+        <dd>
+            <dt>Your card number or Mobile number</dt>
+            <dd><input placeholder="Enter card or mobile number" onkeyup="verifyCard()" type="text" id="cardNumberInput"/> <img height="20" width="50" align="left" id="pic"/></dd>
+        </dd>
+    </dl>
+</body>
+</html>
+
+-slice(): 		It reads and return chars between specified index.
+
+Syntax:       slice(startIndex,endIndex) => it return chars between specified index
+		   slice(startIndex)		=>it return or read char from start to end index
+		   slice(7,3)			=>It can't be read, end index must be index after start.
+
+-substring(): 		It reads specified char bi-directional.
+
+Syntax:	   substring.(startIndex,endIndex) => end index an be any direction
+		   substring(7,0)		=> from 7 to 0[start]
+		   substring(7) 			=>from 7 to end
+	
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function getDatails() {
+        var emailInput = document.getElementById("email").value;
+        var atPosition = emailInput.indexOf("@");
+
+        var id = document.getElementById("id");
+        id.innerHTML = emailInput.substring(atPosition, 0);
+
+        var domain = document.getElementById("domain");
+        domain.innerHTML = emailInput.substring(atPosition + 1);
+      }
+    </script>
+    Your Email:<input type="text" id="email" onblur="getDatails()" />
+    <dl>
+      <dt>Your Id</dt>
+      <dd id="id"></dd>
+
+      <dt>Domain</dt>
+      <dd id="domain"></dd>
+    </dl>
+  </body>
+</html>
+
+
+
+-split()	It split a string at specified char and return in an array
+
+syntax: 		string.split("char")
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var products = "Samsung TV-45000, Nike casuals-1000.33";
+      var [tv, shoes] = products.split(",");
+      var [name, price] = shoes.split("-");
+      var [tvName, tvPrice] = tv.split("-");
+      document.write(`
+        <h2>Shoes Details</h2>
+        Name: ${name}<br/>
+        Price: ${price}
+        <hr>
+        <h2>TV Details</h2>
+        Name: ${tvName}<br/>
+        Price: ${tvPrice}
+      `);
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+trim()=> It is used to remove leading spaces
+		[space before and after string]
+
+
+var products = "               laptop                   ";
+console.log("after trim method", products.trim());		//laptop (without leading space)
+
+	
+
+
+
+
+
+Primitive Data type
+1.Number
+2.String
+3.Boolean 
+							Boolean Data type
+							===============
+
+
+-Boolean type are used in decision making
+a)true
+b)false
+
+
+			true=>1
+			false=>0
+
+	var x=true;
+	var y= false
+	
+	if(y==1){
+
+	}else{
+
+	}
+
+true + true   =  2
+
+1+1=2
+
+true + "A" = trueA
+
+true + 10 = 11
+
+
+Note: We use Ternary Operator in decision making
+
+if(condition){ true part execute}
+else{ false part execute}
+
+
+Syntax of ternary operator:
+(condition) ? true part execute : false part execute;
+
+
+; => end of statement
+
+
+
+if(condition1)
+{
+	if(condition2){
+		print(1)
+	}else{
+		print(0)
+	}
+	
+}
+
+[?:]
+condition1?  condition2? print(1) : print(0)      :print('');
+
+
+
+					Undefined type
+					============
+
+-It specified that there is no value defined in reference
+
+document.write("x =", x);     //x =undefined
+
+
+We can use this 'undefined' keyword to verify the value
+
+
+FAQ: How to verify the value?
+	if(referenceName)
+
+FAQ: what is difference between undefined and not-defined?
+Ans: undefined verifies type
+	not-defined verifies reference.
+
+
+						null data type
+
+-Undefined is configured by js for any reference if value is not found during compile time
+
+-null is configured by js for any reference if value is not found in run time
+
+-null is related to exception
+
+example:
+<script>
+  var price = prompt("Enter a price"); // if user canceled
+  console.log(price);
+  if (price == null) {
+    document.write("You canceled -Plz provide price");
+  } else if (price == "") {
+    document.write("Price can't be empty");
+  } else {
+    document.write(`Price is ${price}`);
+  }
+</script>
+
+
+
+
+Primitive Data Type
+Immutable -> it can't be change, it is fixed
+-number
+-string
+-undefined
+-null
+
+
+Non -Primitive
+Mutable -> it can be change
+Array
+Object
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+						Non - primitive Data type
+
+-they are mutable type
+-It can be change
+-They don't have fixed range for values
+-They are store in heap memory.
+
+-Non primitive type are:
+	a)Array
+	b)Object
+	c)Map
+
+
+
+
+							Array
+
+Configuration of Array
+=================
+
+Array comprises of 2 phrases
+1. Declaring of Array
+2. Initializing memory  or assigning memory for array
+
+Syntax: Declaring 
+		
+		var product1;
+		products1=[ ]
+		let product2;
+		products2=[ ]
+	
+		const product=[ ]			
+
+
+		[ value1, value, value3]
+
+		product =[ ]
+
+		var products = new Array()		
+
+
+FAQ: What is difference between array [ ] and 'Array()'
+Ans: Array() referrer discreet memory
+	[ ] continuous memory
+
+Syntax: Initialization
+
+		var product=new Array("A",20,true)
+		var products=['a', 23, false]
+
+
+
+
+Storing data into Array:
+
+Primitive data type (number,string, Boolean, null, undefined)
+2. Non primitive data type
+3. Functions
+
+<script>
+  var values = [
+    110,
+    "Tv",
+    true,
+    [
+      "Pune",
+      "Nagpur",
+      function () {
+        document.write("inside array");
+      },
+    ],
+    function () {
+      document.write("hellow");
+    },
+  ];
+
+  var [id, name, stock, cities, hello] = values;
+  document.write(cities[2]());
+  //   document.write(hello());
+  //   document.write(id);
+</script>
+
+
+
+				
+						Array Manipulations
+
+Array is Mutable ( it can be change, it don't have fixed value
+
+1. length => It return total count of elements present in array
+
+2. Methods for reading values
+		a)toString()
+		b)join()
+		c)slice()
+		
+		d) find()
+		e) map()
+		f) filter()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

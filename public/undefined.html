@@ -1,0 +1,11 @@
+<script>
+  var price = prompt("Enter a price"); // if user canceled
+  console.log(price);
+  if (price == null) {
+    document.write("You canceled -Plz provide price");
+  } else if (price == "") {
+    document.write("Price can't be empty");
+  } else {
+    document.write(`Price is ${price}`);
+  }
+</script>

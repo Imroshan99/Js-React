@@ -1263,13 +1263,121 @@ Array is Mutable ( it can be change, it don't have fixed value
 1. length => It return total count of elements present in array
 
 2. Methods for reading values
-		a)toString()
-		b)join()
-		c)slice()
-		
-		d) find()
-		e) map()
-		f) filter()
+		a)toString()				return as in string, seprated with ','
+		b)join()					separated with custom delimeter (exp:-,+)
+		c)slice()					it return elements from specified index
+		d) find()					It return first occurance that match condition
+		e) map()					It return all elements, It is an iterator.
+		f) filter()					It return all occurances that match condtion
+
+
+	map(), filter(), find()
+
+	Syntax: array.(callbackFn/namelessFn)
+
+
+Example:
+<script>
+  var sales = [1999, 350, 500, 560, 240, 2000, 1000, 1500];
+  var result1 = sales.find(function (values) {
+    return values > 1000;
+  });
+
+  var result2 = sales.filter((values) => values > 500);
+
+  document.write(result);
+</script>
+
+Read array properties & elements
+toString()
+join()
+map()
+filter()
+find()
+slice()
+for..in
+for..of
+
+					for...in
+
+
+- it is an iterator used to read all the properties from array				
+Syntax:
+			for (var property in collection)
+			{
+				document.write(` ${property} ${collection[property]} <br/>`)
+			}
+
+					for..of
+
+-It is an iterator used to read all elements [values] from array.
+Syntax:		
+			for( var item of  collection   )
+			{
+
+			}
+
+<script>
+  var sales = ["Laptop", 340, 5001, 2324, 56, 900, "Ele"];
+
+  for (var property in sales) {
+    document.write(` ${property} ${sales[property]} <br/>`);
+  }
+
+  for (var item of sales) {
+    document.write(item + "<br/>");
+  }
+</script>
+
+FAQ: Difference between loop & iterator?
+
+Ans: Loop compraises of inititlaization, condition, updation to read values from collection.
+	Iterator is design pattern that allows to read values from collection in sequential order.
+	it doesn't require intitalization, condition & updation
+
+
+
+
+
+
+
+					Array Manipulation
+
+push()			It add new element's as last element
+unshift()			It add new element's as first element
+splice()			It add new element at any specific location
+pop()			It remove last element
+
+Syntax:
+	array.push('item1','item2')
+	array.unshift('item1')
+
+	splice(indexNumber, deleteCount, 'item1', 'item2')
+
+
+
+<script>
+  var categories = ["Electronics", "Clothing", "Home & Kitchen", "Books", "Toys"];
+  categories.unshift("All");
+
+  categories.push("Laptop");
+
+  categories.splice(2, 1, "KIDS", "MENS");
+  document.write(categories);
+</script>
+
+
+
+How to do empty array?
+	var category=["laptop","mobile"]
+
+-assign '[]' to array
+-set length to '0'
+
+var categories = ["Electronics", "physics", "bio"];
+  categories.length = 0;
+  categories = [];
+  console.log(categories);
 
 
 
@@ -1305,17 +1413,25 @@ Array is Mutable ( it can be change, it don't have fixed value
 
 
 
+Object
+Array Object
+fetch() 			// API integration 
+
+Project => Monday>> Tuesday
 
 
 
+var a;			declaration
 
+a=10			// Assignment
 
+var z=45			//Initialization		
 
+i<=5				//condition
 
+i++				//increment
 
-
-
-
+i--				//decrement
 
 
 

@@ -1,0 +1,13 @@
+<script>
+  var categories = ["Electronics", "Laptop", "Clothing", "Home & Kitchen", "Sports & Outdoors"];
+  document.write("toString() => ", categories.toString(), "<hr/>"); // seprated with ','
+
+  document.write(categories.join("-+-"), "<hr/>");
+
+  document.write(categories.slice(0), "<hr/>");
+
+  categories.map(function (categoryValue) {
+    console.log("values==>", categoryValue);
+    document.write(`<button> ${categoryValue} </button> <br/>`);
+  });
+</script>

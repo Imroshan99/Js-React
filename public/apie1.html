@@ -1,0 +1,9 @@
+<script>
+  fetch("https://fakestoreapi.com/products")
+    .then(function (data) {
+      return data.json();
+    })
+    .then(function (product) {
+      document.write(product);
+    });
+</script>

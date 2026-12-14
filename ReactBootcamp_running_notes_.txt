@@ -1383,21 +1383,25 @@ var categories = ["Electronics", "physics", "bio"];
 
 
 
+Reverse & sorting
+
+sort()			Arrange array elements in ascending order
+reverse()			arrange in reverse order[bottom to top]
 
 
 
 
 
+Primitive Data Type
+-Number
+-String
+-Null
+-Undefined
+-Boolean
 
-
-
-
-
-
-
-
-
-
+No-Primitive Data Type
+-Array
+-Object
 
 
 
@@ -1432,6 +1436,223 @@ i<=5				//condition
 i++				//increment
 
 i--				//decrement
+
+
+
+
+
+
+
+							Object Data Type
+
+Syntax: 
+		let tv= { }			//object
+
+Syntax:
+		let tv={
+			key: value,
+			key: value,
+		}
+
+-Data and logic is stored in an object in the form of 'Key:value'
+- all keys are "string" type
+-Value  can any type, Primitive or No-primitve
+-If object comprises only data and no logic  then it is referred as 'JSON'
+[JavaScript Object Notation]
+-JSON formats is used to represent the data.
+
+[XML, JSON]
+
+
+JSON:
+
+	let Product= {
+		"Name":"Samsung",
+		"Price":"34.00",
+		"cities":"[]"
+		}
+
+
+XML:
+
+	<Products>
+		<Name> Samsung </Name>
+		<Price> 34.00 </Price>
+	</Products>
+
+
+
+-You can access any value using reference object & key
+
+objectName.key			//value
+
+
+
+  var tv = {
+    Name: "Samsung TV",
+    Price: 5000,
+    Stock: true,
+    Cities: ["Delhi", "Nagpur"],
+    Rating: { Rate: 4.5, Count: 3000 },
+  };
+
+
+tv.Rating.	Rate		//4.5
+
+
+What is an Object in JavaScript?
+-Key: values pair
+-It is used to keep all related data and logic together.
+-If Object maps only to data then it is known as JSON.
+[JavaScript Object Notation]
+-Every keys are 'String' type
+-Every values can be any type (primitive, non-primitive)
+
+
+
+
+
+
+
+
+									Array Of Object
+
+
+
+
+Table:
+
+
+Product ID			Name			Price
+-----------------------------------------------------------------
+1					TV				45
+2					MOBILE			770
+
+
+
+Data Format:
+
+	var Product = 
+	[
+		{productId:1, Name:'TV', Price:45},
+		{productId2,Name:"MOBILE", Price: 770}
+	]
+	
+
+Syntax:
+		[{},{},{}]			///Array of Object
+
+
+
+										API [Application Programming Interface]
+										================================
+
+:API [Application Programming Interface]
+To make the data reachable to every device
+
+
+
+
+
+
+										FakeStore API
+
+
+GET Request: https://fakestoreapi.com/products
+
+
+
+/products							[ {}, {}, {} ]
+/products/1						{ }	specific product  by id
+/products/categories				[ , , , ]
+/products/category/jewelery			[ {}, {}]
+
+
+										API Integration
+
+
+
+-To access API URL in the browser , browser need 'XHR' (XMLHTTPRequest) object.
+-JavaScript provided promise called 'fetch()' which uses XMLHttpRequest
+-Promise function that return accurate status of any task.
+
+		Promise		Fullfilled
+		Promise 		Reject
+		Promise		Failed	
+
+
+Syntax:
+			fetch('API | url | Path')
+			.then(function(){
+				//success
+			})
+			.catch(function(){
+				failure
+			})
+			.finally(function(){
+				always.
+			})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

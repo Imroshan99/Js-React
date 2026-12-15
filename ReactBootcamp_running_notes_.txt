@@ -1538,7 +1538,7 @@ Data Format:
 		{productId2,Name:"MOBILE", Price: 770}
 	]
 	
-
+		Product[0].Name		//TV
 Syntax:
 		[{},{},{}]			///Array of Object
 
@@ -1583,6 +1583,10 @@ GET Request: https://fakestoreapi.com/products
 
 Syntax:
 			fetch('API | url | Path')
+			.then(function(data){
+				//success
+				return data.json()
+			})
 			.then(function(){
 				//success
 			})
@@ -1593,6 +1597,7 @@ Syntax:
 				always.
 			})
 
+-fetch return in binary formate data
 
 
 
@@ -1600,6 +1605,53 @@ Syntax:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  fetch("https://fakestoreapi.com/products/2")
+    .then(function (data) {
+      return data.json();
+    })
+    .then(function (product) {
+      product.map(function (item) {
+        console.log(item.image);
+        document.write(`
+                    <div>
+                        <img src=${item.image} width="100" height="300"/>
+                        <h3> ${item.title}</h3>
+                        <p>${item.price}</p>
+                            <hr/>
+                    </div>
+            `);
+      });
+    });
+</script>
+
+
+
+
+								Flipkart like App
+
+
+what is forEach loop?
+
+
+let fruits=["roshan","banana","Apple"]
+
+fruits.forEach(function(item){
+document.write(item)
+})
 
 
 
@@ -1622,29 +1674,6 @@ Syntax:
 
 
 		
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

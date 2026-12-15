@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flipkart</title>
+  </head>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    nav {
+      background-color: rgb(107, 107, 222);
+      color: white;
+      padding: 15px 8%;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    .container {
+      width: 50%;
+      margin: 40px auto;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: white;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px #ddd;
+    }
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+    }
+    .product-title {
+      font-size: 15px;
+      font-weight: bold;
+    }
+    .product-price {
+      font-size: 15px;
+      color: rgb(103, 103, 231);
+    }
+    .viewBtn {
+      background-color: rgb(103, 103, 231);
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      background-color: #0008;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .modal-content {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 700px;
+      position: relative;
+    }
+    .modal-body {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      padding: 20px;
+    }
+    .modal-body img {
+      width: 40%;
+      height: 300px;
+      object-fit: contain;
+    }
+    .close {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 30px;
+      cursor: pointer;
+      color: black;
+    }
+  </style>
+  <body>
+    <script>
+      getProduct();
+      function getProduct() {
+        fetch("https://fakestoreapi.com/products")
+          .then(function (response) {
+            return response.json();
+          })
+          .then(function (products) {
+            let productContainer = document.getElementById("productContainer");
+            console.log("products==>", products);
+            products.forEach(function (product) {
+              console.log("---------product-----", product);
+              productContainer.innerHTML += `
+              <div class="card">
+                <img src="${product.image}" class="product-image"/>
+                <h4 class="product-title">${product.title}</h4>
+                <h4 class="product-price"> &#8377; ${product.price}</h4>
+                <button class="viewBtn" onclick="viewDetails(${product.id})"> View Details</button>
+              </div>
+
+
+              `;
+            });
+            document.getElementById("loader").style.display = "none";
+          });
+      }
+
+      function viewDetails(id) {
+        alert(id);
+        fetch(`https://fakestoreapi.com/products/${id}`)
+          .then(function (response) {
+            return response.json();
+          })
+          .then(function (product) {
+            document.getElementById("detailImage").src = product.image;
+            document.getElementById("detailTitle").textContent = product.title;
+            document.getElementById("detailPrice").textContent = "$" + product.price;
+          });
+
+        document.getElementById("productModal").style.display = "flex";
+      }
+    </script>
+    <nav>Flipkart</nav>
+    <div class="container">
+      <h2>Our Products</h2>
+    </div>
+    <div id="loader">Loading products..</div>
+
+    <div class="row" id="productContainer"></div>
+
+    <!-- modal -->
+    <div id="productModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Product Details</h2>
+      </div>
+      <div class="modal-body">
+        <img id="detailImage" />
+        <h3 id="detailTitle"></h3>
+        <h3 id="detailPrice"></h3>
+        <p id="detailDescription"></p>
+
+        <div>
+          <strong>category</strong>
+          <span id="detailCategory"></span>
+        </div>
+        <p><strong>Rating:</strong> <span id="detailRating"></span></p>
+        <p><strong>Reviews:</strong> <span id="detailReviews"></span></p>
+      </div>
+    </div>
+  </body>
+</html>

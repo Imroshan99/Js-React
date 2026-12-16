@@ -16,9 +16,30 @@
       font-size: 30px;
       font-weight: bold;
     }
+
     .container {
-      width: 50%;
+      width: 100%;
       margin: 40px auto;
+      text-align: center;
+    }
+
+    .container h2 {
+      color: rgb(55, 55, 180);
+      font-size: 28px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .container h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      background-color: rgb(107, 107, 222);
+      margin: 12px auto;
+      border-radius: 5px;
     }
     .row {
       display: grid;
@@ -144,19 +165,29 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal()">&times;</span>
         <h2>Product Details</h2>
-      </div>
-      <div class="modal-body">
-        <img id="detailImage" />
-        <h3 id="detailTitle"></h3>
-        <h3 id="detailPrice"></h3>
-        <p id="detailDescription"></p>
 
-        <div>
-          <strong>category</strong>
-          <span id="detailCategory"></span>
+        <div class="modal-body">
+          <img id="detailImage" />
+
+          <div>
+            <h3 id="detailTitle"></h3>
+            <h3 id="detailPrice"></h3>
+            <p id="detailDescription"></p>
+
+            <strong>Category:</strong>
+            <span id="detailCategory"></span>
+
+            <p>
+              <strong>Rating:</strong>
+              <span id="detailRating"></span>
+            </p>
+
+            <p>
+              <strong>Reviews:</strong>
+              <span id="detailReviews"></span>
+            </p>
+          </div>
         </div>
-        <p><strong>Rating:</strong> <span id="detailRating"></span></p>
-        <p><strong>Reviews:</strong> <span id="detailReviews"></span></p>
       </div>
     </div>
   </body>

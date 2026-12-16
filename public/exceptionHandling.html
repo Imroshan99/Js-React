@@ -1,0 +1,14 @@
+<script>
+  try {
+    var a = prompt("Enter a value:");
+    var b = prompt("Enter another value:");
+    if (b == 0) {
+      throw new Error("Division by zero is not allowed.");
+    } else {
+      var result = a / b;
+      alert("The result of division is: " + result);
+    }
+  } catch (error) {
+    alert("Error: " + error.message);
+  }
+</script>

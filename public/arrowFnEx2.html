@@ -1,0 +1,7 @@
+<script>
+  fetch("https://fakestoreapi.com/products")
+    .then((response) => response.json())
+    .then((product) => {
+      product.map((productDataObj) => document.write(productDataObj.title + "<hr/>"));
+    });
+</script>

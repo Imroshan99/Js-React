@@ -1639,9 +1639,39 @@ Syntax:
 </script>
 
 
+							Exception Handling
 
 
-								Flipkart like App
+-In computer programming there 2 type errors are present
+a) Compile time error
+b) Run time errors
+
+
+Compile time error: Compile time error are syntactical errors, due to which program fails to compile
+
+Run time errors: unable understand the application instruction
+
+
+try  		=> Monitoring block
+catch 	=> handler block (error the catch)
+throw	=> exception throw
+finally	=> always executes(memory cleanup)
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+							Flipkart like App
 
 
 what is forEach loop?
@@ -1655,6 +1685,410 @@ document.write(item)
 
 
 
+
+
+
+
+						Function in JS
+
+					
+-Function is used to 'refactor' the code.
+-So that you can reuse the code
+
+Function configuration 2 techniques
+a) function declaration
+		syntax:
+			function Name()
+			{
+
+			}
+
+b) function expression
+
+			syntax:
+			var Name=function()
+			{
+
+			}
+
+<script>
+  var msg = prompt("Please enter your name:", ""); //virat
+  var print = function () {
+    alert("Hello " + msg + "! Welcome to our website.");
+  };
+
+  print();
+
+  print();
+</script>
+
+
+
+
+Function Structure:
+-Every functions comprises of 3 basic elements
+
+a) declaration
+b) Signature
+c) Defination
+
+	Syntax:
+			function Print(parameter)
+			{
+			}
+
+			function Print()  => declaration
+			Print()		 => signature
+			{ }			=> Definition
+			()			=> for function calling
+
+
+Function Parameter:
+-Function parameter is used to modify the function
+-Every function have parameters
+a) formal parameters
+b) Actual parameter
+
+	function Print(a,b,c,d=45)				// msg: formal parameter
+	{ 
+		print(a+b)
+	 }
+
+	Print( 24,45,32)				//string: Actual Parameter
+
+Actual parameter can be any type
+-primitive
+-non primitive
+-function type
+
+<script>
+  function Print(a, b, c, d = { name: "roshan obj" }) {
+    // msg: formal parameter
+    document.write("formal Parameter: " + a + "<br>"); //24
+    document.write("formal Parameter: " + b + "<br>");
+    document.write("formal Parameter: " + c + "<br>");
+    document.write("formal Parameter: " + d.name + "<br>");
+  }
+
+  Print("roshan", true, ["hello"]); //string: Actual Parameter
+</script>
+
+
+
+
+
+						Function with return
+
+-By default normal functions are void type
+-void means: no return
+-Every js functions:
+	1. allocates memory
+	2. performs operations
+	3. Memory destroy
+	4. It will not return any values
+
+
+		function funName()
+		{
+
+		}
+
+-Function can use 'return' jump statement
+
+
+		function Fname()
+		{
+			return value;
+		}
+
+
+-keep memory of function available even after the function end
+-If there is no "return' ,it is void type which remove memory of function
+
+
+
+
+						Impure Function
+
+-they can access the memory outside of function and modify the memory
+
+
+<script>
+  var c = 0;	//outside memory
+  function Addition(a, b) {
+    c = a + b;
+  }
+  Addition(20, 30);
+  document.write(c);
+</script>
+
+
+						Pure Function
+
+function Addition(a,b)
+{
+	return a+b				it allocats own memory
+	
+}
+
+document.write(Addition(30,30))
+
+
+-It memory allocate for functionaly and result
+-It is used own memory, is called Pure function
+
+
+
+
+
+							Function Recursion
+
+-It is a process of accessing a function with the context of same function
+-function call by itself.
+
+
+syntax:
+		function f1()
+		{
+			f1()
+		}
+		f1()
+
+
+
+						Anonymous function
+
+-It is a function without name.
+
+
+
+Syntax:
+		function ()
+		{
+		}
+
+
+
+-Anonymous function is also called 'IIFE' 
+[Immediately invoked function expression]
+
+Example:
+
+  (function(){})()
+
+
+
+
+
+
+
+							Arrow function
+
+-It is provided in ES6 version
+-It is a shorthand technique of writing a function
+-It is good for callback function
+
+	()				function parameters
+	=>				return/single statement to execute
+	{ }				multiple statement to execute
+
+
+
+			Normal function
+
+			function FunName() {   code ... }
+
+
+			Arrow function
+				
+			FunName=()=>code
+
+Example: noramal function
+
+		function getDetails(a,b)	
+		{
+			return a+b
+		}
+
+		getDetails(10,20)
+
+
+Example: Arrow function
+
+		<script>
+  const getDetails = (a, b) => a + b;
+
+  document.write(getDetails(20, 30));
+</script>
+
+
+
+			Normal function :   function (){}	
+			Arrow function 	 :   ()=>{}
+			
+
+<script>
+  fetch("https://fakestoreapi.com/products")
+    .then((response) => response.json())
+    .then((product) => {
+      product.map((productDataObj) => document.write(productDataObj.title + "<hr/>"));
+    });
+</script>
+
+
+-Anonymous function for react [IIFE]
+-Arrow function for react
+
+
+
+								
+
+
+						JavaScript Operators
+
+1.Arithmatic operators
+	+,-,%,*,/
+
+
+2.Assignment Operator
+
+	=                      a=10					10 is assigned to a
+	+=			a+=5				a=a+5
+	-=			a-=5					a=a-5
+	*=			a*=5					a=a*5
+	/=, %=		a/=5, a%=5			a=a/5, a=a%5
+
+3. Comparison operator
+
+	= =							5 == 5      => true
+	===							5 === "5"  => false
+	<							5<10		=>true
+	>							5>10		=>false
+	!=							5!=3       => true
+	
+	!==							5 !== "5"   => true
+
+
+
+==      
+-compare values 
+ 
+===
+- compare values as well as data type
+
+
+
+
+3. Logical operator
+
+a) && - logical AND
+b) ||  - Logical OR
+c) !  -    Logical NOT
+
+let age =22;
+
+console.log(age>18 && age<30)		//true
+
+console.log(age>18 || age==20)		//true
+
+
+				!true       // false
+
+				!false     //true
+
+
+4. Turnary Operator [ ? : ]
+
+	if(a>5){
+		//true part
+	}else{
+		//false
+	}
+
+syntax
+	(condition)?  true part (expression1) : false part(expression 2)
+
+
+5. Type operators
+
+typeof   => it return data type
+
+
+
+6. Nullish and optional operator
+
+??			Nullishs coalescing operator
+?.			optional chaining operator
+
+		
+var username =null
+console.log( username ?? "roshans")
+
+
+var obj= {name:'roshan'}
+console.log(obj?.sirname)		// undefined
+
+
+
+
+
+
+
+
+
+
+Operators in java/javascript/python
+
+1) Arithmatic operator (+-%*)
+2) Assignment operator  ( =, +=, -=)
+3) Conditional operator (<, >, <=, >=)
+4) Turnary Operator [? :]
+5) Bitwise Operator  [ XOR, and, OR,~NOT]
+6) Nullish and optional operator ( ?? , ?.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+								React.js
+								======
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
 
 
 

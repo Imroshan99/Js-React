@@ -2059,25 +2059,55 @@ Operators in java/javascript/python
 
 
 								React.js
-								======
+							      =========
+
+
+-React is JavaScript library for building UI
+-We build small, reusable, pieces of code called 'Components'
+-React- quick reactions
+-React and React.js both are same
+-But Angular and Angular.js both are different
+
+Why people use React.js?
+1) Reusable components which save time of developers
+2) Fast updates using virtual DOM
+3) Large community support and many library we can use with it
+
+Setup for react project
+1. NodeJS install
+2. VS code
+
+What is command use to create React project?
+or React  Project creation command?
+
+	npm create vite@latest projectname
+
+
+Q. which command is used to run the project?
+	npm run dev
+
+
+Important files
+index.html single HTML page
+main.jsx starting point, connect to the page
+App.jsx: your first component
+
+
+							JSX
+
+JSX is a syntax that looks like HTML but lives inside javascript
+JSX is combination HTML & JavaScript
+We can write javaScript inside HTML
 
 
 
+Syntax of component:
 
+function ComponentName(){
+return <>   </>
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+export default App
 
 
 

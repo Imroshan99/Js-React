@@ -2083,6 +2083,7 @@ or React  Project creation command?
 	npm create vite@latest projectname
 
 
+
 Q. which command is used to run the project?
 	npm run dev
 
@@ -2099,15 +2100,111 @@ JSX is a syntax that looks like HTML but lives inside javascript
 JSX is combination HTML & JavaScript
 We can write javaScript inside HTML
 
+Rules of JSX
+
+1. Ruturn one parent element (use <> </> called Fragment, if your don't want extra tag in dom always <></>
+2. Close every tag ex: <img/>, <div> </div>, <Component/>, <br/>,<hr/>
+3. Use className instead of class
+4. Use { } to put javascript inside jsx
+5. Style use for inline css ex: style={{color:'red'}}
+Use { }  to write javascript in HTML tags
 
 
-Syntax of component:
+							Components
 
-function ComponentName(){
-return <>   </>
+ -Break a small pages to build application, means reusable part
+- A component in javascript that return jsx.
+
+Syntax:
+
+		function Welcome(){
+			return <h2> hii </h2>
+		}
+
+Syntax: [ES6 arrow function]
+
+		const Welcome=()=><h2> hii</h2>
+
+
+
+-one component per file
+
+
+
+
+In javascript we write browser event
+syntax:      onchange, onblur
+
+
+React, event are synthetic event
+syntax: 	onChange, onBlur
+
+
+		onchange=> Browser event
+		onChange=> Synthetic event
+
+
+		const target={value:'Roshan sir'}
+
+		target.value		// Roshan Sir
+
+
+export default function Header() {
+  function getInputData(e) {
+    console.log("rrrr name:", e.target.value);
+  }
+
+  const getSubjectName = (event) => {
+    console.log("rrrr Subject name:", event.target.value);
+  };
+  return (
+    <>
+      <input onChange={getInputData} placeholder="Enter your name" />
+      <hr />
+      <input onBlur={getSubjectName} placeholder="Enter your subject name" />
+    </>
+  );
 }
 
-export default App
+
+
+
+			Phase of component:
+
+			Component Mount  == Birth of Component
+			Component Update  == Growth of Component
+			Component Unmount == Destroy of component
+
+
+
+	content render by DOMContentLoaded() function
+
+
+
+
+cross broder remmitance site
+		USD - INR
+		GBP - INR
+		INR- USD
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+							Props
+
+
+
+
 
 
 

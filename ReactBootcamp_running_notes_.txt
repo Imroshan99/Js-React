@@ -2025,7 +2025,7 @@ var username =null
 console.log( username ?? "roshans")
 
 
-var obj= {name:'roshan'}
+var obj= {name:'roshan',}
 console.log(obj?.sirname)		// undefined
 
 
@@ -2182,12 +2182,81 @@ export default function Header() {
 
 
 
-cross broder remmitance site
-		USD - INR
-		GBP - INR
-		INR- USD
+								Props
+
+-Props(Properties)
+-Props is used to Send data from parent component to the child component.
+-Props are read only and in object data type
+		
+		App   --- Parent
+		Father---child
+
+
+
+		father is parent of Child component
+
+
+Syntax:
+		<Component  name="Roshan"  />
+
+
+
+		function Component (props){
+		
+		console.log(props)				// {name:"Roshan"}
+
+		console.log(props.name)			// Roshan
+		}	
+
+
+
+
+
+
+
+
+
+
+
+		App.jsx (name="roshansss") => Father=> ChildComponent
+
+	Props drilling: It is the process passing data from parent component to its ansester child component in component heirarchi
+
+
+
+
+what is props
+-Props is used to send data from parent component to it's child component
+
+what is props drilling
+ It is the process passing data from parent component to its ansester child component in component hierarchy
+
+
+
+							Event
+
+
+
+
+-Event are written in camelCase (onChange, onBlur, onFocus, onKeyUp)
+-An event handler is a function that runs when something happen.
+-It perform User action
+
+
+
+
+	<button onClick={handleClick}  >			event
+		where onClick is event
+		and handleClick is event handler
+
+Passing Argument:
+
+		<button onClick={()=>sayHi("Roshan")}
+
+
 		
 
+	git clone https://github.com/Imroshan99/react-batch-7-30.git
 
 
 
@@ -2200,28 +2269,6 @@ cross broder remmitance site
 
 
 
-							Props
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-
-
-
-
-
-		
 
 
 
